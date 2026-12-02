@@ -15,7 +15,7 @@ class Program
     static void Main(string[] args)
     {
         string[] gameTitles = { "Planet Coaster", "League of legend", "Hollow knight", "Ace attorney", "DJ Max respect V" };
-        string[] minutesPlayed = { "17 082", "68 643", "1 836", "1 260", "4 698" };
+        int[] minutesPlayed = { 17082, 68643, 1836, 1260, 4698 };
         for (int i = 0; i < gameTitles.Length; i++)
         {
             Console.WriteLine(gameTitles[i] + " - " + minutesPlayed[i] + " minutes");
